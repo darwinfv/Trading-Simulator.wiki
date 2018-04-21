@@ -32,6 +32,13 @@
   <tr>
     <td> GET-LATEST-VALUE </td>
     <td> - </td>
+    <td>  JSON:
+      <br>Key:Value
+      <br> &lt;currency name&gt;:&lt;currency value&gt;</td>
+  </tr>
+  <tr>
+    <td> GET-GRAPH-VALUES </td>
+    <td> currency, token </td>
     <td>  JSON</td>
   </tr>
 </table>
