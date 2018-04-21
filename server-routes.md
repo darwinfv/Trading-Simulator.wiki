@@ -27,13 +27,20 @@
   <tr>
     <td> RESET-PASSWORD </td>
     <td> email, password </td>
-    <td>  message</td>
+    <td>  message </td>
   </tr>
   <tr>
     <td> GET-LATEST-VALUE </td>
     <td> - </td>
     <td>  JSON:
-      <br>Key:Value
+      <br> contains 3 JSONs:
+      <br>
+      <ol>
+        <li> currencies: has current values of all currencies </li>
+        <li> volatility: has volatility of all currencies </li>
+        <li> changes: last change in the currency
+      </ol>
+      They all have the following Key:Value format:
       <br> &lt;currency name&gt;:&lt;currency value&gt;</td>
   </tr>
   <tr>
