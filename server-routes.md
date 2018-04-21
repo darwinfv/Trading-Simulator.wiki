@@ -24,4 +24,14 @@
     <td> email, password </td>
     <td>  token, message</td>
   </tr>
+  <tr>
+    <td> RESET-PASSWORD </td>
+    <td> email, password </td>
+    <td>  message</td>
+  </tr>
+  <tr>
+    <td> GET-LATEST-VALUE </td>
+    <td> - </td>
+    <td>  JSON</td>
+  </tr>
 </table>
