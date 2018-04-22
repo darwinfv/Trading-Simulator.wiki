@@ -48,4 +48,19 @@
     <td> currency, token </td>
     <td>  JSON</td>
   </tr>
+  <tr>
+    <td>GET-USER </td>
+    <td> token </td>
+    <td>  JSON </td>
+  </tr>
+  <tr>
+    <td> trade </td>
+    <td> JSON of JSONs (you know about it kunal keygen) </td>
+    <td>  message </td>
+  </tr>
+  <tr>
+    <td>UPDATE-THINGS </td>
+    <td> min, checkForCycles </td>
+    <td>  min, checkForCycles </td>
+  </tr>
 </table>
