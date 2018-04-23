@@ -63,4 +63,9 @@
     <td> min, checkForCycles </td>
     <td>  min, checkForCycles </td>
   </tr>
+  <tr>
+    <td> VERIFY-TRADE </td>
+    <td> token, email, currA, currB, amt </td>
+    <td>  status, message </td>
+  </tr>
 </table>
