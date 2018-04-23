@@ -65,7 +65,7 @@
   </tr>
   <tr>
     <td> VERIFY-TRADE </td>
-    <td> token, email, currA, currB, amt </td>
+    <td> token, currA, currB, amt </td>
     <td>  status, message </td>
   </tr>
 </table>
